@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "767034929333",
+    "project_id": "flutter-ipsas",
+    "storage_bucket": "flutter-ipsas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767034929333:android:4a4ca845ca0a8c3cc28efc",
+        "android_client_info": {
+          "package_name": "com.example.studybuddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "767034929333-okhpe6m41160bcjbchpelh7stmsgoj91.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOPSMIzDP4F28ZlZHdbVb23CPOE9AUlD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "767034929333-okhpe6m41160bcjbchpelh7stmsgoj91.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
